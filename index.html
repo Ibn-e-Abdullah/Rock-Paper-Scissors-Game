@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock, Paper & Scissors Game</title>
+    <link rel="stylesheet" href="style.css" >
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <header>
+        <h1>Rock Paper & Scissors Game</h1>
+    </header>
+
+    <section class="made">
+        <div class="reset">
+        <i class="fa-solid fa-power-off"></i>
+        </div>
+         <div class="madeBy">
+        <pre>Prepared by: Ibn E Abdullah</pre>
+        </div>
+    </section>
+    
+    <div class="images-container">
+        <div class="image-div rock"><img src="Rock .jpeg" >rock</div>
+        <div class="image-div paper"><img src="paper.jpeg">paper</div>
+        <div class="image-div scissors"><img src="scissors.jpeg" >scissors</div>
+    </div>
+
+
+    <div class="selectImages">
+        <div id="youSelect">
+            <p class="selectHeadings">You</p>
+            <p id="yourText"></p>
+        </div>
+        <div id="compSelect">
+            <p class="selectHeadings">Computer</p>
+            <p id="compText"></p>
+        </div>
+    </div>
+
+    <div class="score">
+        <div class="score-section">
+        <P>You</P>
+        <p id="you-score"> 0 </p>
+        </div>
+
+        <div class="score-section">
+            <P>Computer</P>
+            <p id="computer-score"> 0 </p>
+        </div>
+    </div>
+
+    <div class="msg-container">
+        <p class="msg">Play the Game</p>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
